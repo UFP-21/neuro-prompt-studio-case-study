@@ -1,170 +1,256 @@
-# Neuro Prompt Studio — Case Study
+# Neuro Prompt Studio - LLM Evaluation and Prompt Engineering Case Study
 
-## О проекте
+Neuro Prompt Studio is a case study for a system designed to test, evaluate and improve AI assistant behavior through structured prompt engineering workflows.
 
-Neuro Prompt Studio — веб-приложение для проектирования, тестирования и улучшения системных промптов для production-сценариев.
+The project focuses on practical LLM evaluation: generating test dialogues, checking assistant behavior, detecting weak points in prompts, comparing prompt versions and preparing controlled improvements.
 
-Проект создавался как инженерный инструмент для работы с промптами, AI-агентами и мультиагентными сценариями. Основная задача — не просто написать системный промпт, а проверить его на сценариях, найти слабые места и улучшать через контролируемые изменения.
+## Repository Status
 
-## Какую задачу решает
+This repository is published as a portfolio case study.
 
-В реальных AI-продуктах системный промпт быстро становится частью архитектуры. Его нужно не только написать, но и:
+The full production source code is not public.
 
-- тестировать на разных сценариях;
-- сравнивать версии;
-- проверять устойчивость;
-- отслеживать ухудшения после изменений;
-- контролировать служебные инструкции;
-- улучшать через небольшие безопасные патчи.
+This repository is intended to present:
 
-Neuro Prompt Studio решает эту задачу как отдельный рабочий инструмент.
+* product concept
+* prompt engineering workflow
+* LLM evaluation approach
+* AI assistant behavior testing logic
+* multi-step dialogue testing scenarios
+* prompt version comparison
+* controlled prompt improvement workflow
+* safe public presentation of a private AI project
 
-## Где может применяться
+The original implementation contains private prompt logic, internal test scenarios, evaluation rules, model configuration, business-specific workflows and sensitive materials that are not suitable for public release.
 
-Проект подходит для сценариев:
+This repository does not include:
 
-- AI-продажник;
-- AI-рекрутер;
-- AI-консультант;
-- голосовой AI-агент;
-- поддержка клиентов;
-- обучение и тренажёры;
-- внутренние корпоративные ассистенты;
-- тестирование системных промптов перед внедрением в продукт.
+* full production source code
+* private system prompts
+* API keys or `.env` files
+* real customer data
+* private evaluation datasets
+* internal business workflows
+* production logs
+* sensitive model configuration
+* private reports or spreadsheets with real data
 
-## Что сделано лично мной
+## Problem
 
-- проектирование концепции продукта;
-- проектирование логики работы с системными промптами;
-- сценарии тестирования промптов;
-- мультиагентные цепочки;
-- controlled patching;
-- eval loop для проверки качества;
-- логика сравнения версий;
-- подход к защите от служебных утечек;
-- структура работы с тестовыми профилями и сценариями.
+Many AI assistants work well in simple demos but fail in realistic business conversations.
 
-## Ключевые функции
+Typical problems include:
 
-- создание и хранение системных промптов;
-- тестирование промптов на наборах сценариев;
-- работа с разными ролями агентов;
-- генерация диалогов для проверки поведения;
-- анализ слабых мест;
-- controlled patching;
-- повторная проверка после изменений;
-- сравнение версий;
-- подготовка промптов к production-использованию.
+* weak answers in long dialogues
+* missed user needs
+* poor objection handling
+* inconsistent tone
+* excessive pressure on the user
+* hallucinated facts
+* unstable behavior after prompt changes
+* no clear way to compare prompt versions
+* no repeatable testing process
 
-## Основной workflow
+For business AI assistants, prompt quality should not be based only on subjective impressions. It needs structured testing, evaluation criteria and repeatable improvement cycles.
 
-1. Создаётся системный промпт.
-2. Выбирается набор тестовых сценариев.
-3. Запускается симуляция диалога или поведения агента.
-4. Система собирает ответы и результаты.
-5. Выполняется оценка качества.
-6. Формируются замечания и предложения по улучшению.
-7. Промпт дорабатывается через контролируемый патч.
-8. Новая версия снова проверяется на том же наборе сценариев.
+## Solution
 
-## Архитектурный контур
+Neuro Prompt Studio is designed as a workflow for testing and improving AI assistant prompts.
 
-Проект можно представить как несколько слоёв:
+The system helps simulate realistic conversations, evaluate assistant responses and identify where the prompt needs improvement.
 
-1. Prompt Design Layer  
-   Работа с системными промптами, ролями и ограничениями.
+The main workflow:
 
-2. Scenario Testing Layer  
-   Наборы тестов, профили пользователей, симуляции диалогов.
+1. Define the assistant role and system prompt.
+2. Define the tester role and user behavior scenario.
+3. Generate a test dialogue.
+4. Evaluate the assistant's behavior using structured criteria.
+5. Extract user needs, objections and weak points.
+6. Score the dialogue.
+7. Summarize problems in the assistant behavior.
+8. Compare results across prompt versions.
+9. Prepare controlled prompt improvements.
+10. Repeat testing after prompt changes.
 
-3. Multi-Agent Layer  
-   Взаимодействие разных агентов: продавец, тестировщик, аналитик, улучшатель.
+The focus is not only prompt writing. The project demonstrates a repeatable engineering process around prompt testing, LLM evaluation and controlled behavior improvement.
 
-4. Evaluation Layer  
-   Проверка качества, устойчивости, структуры ответа и соответствия роли.
+## My Role
 
-5. Controlled Patching Layer  
-   Безопасное внесение изменений без полного переписывания промпта.
+My work on this project focused on:
 
-6. Regression Check Layer  
-   Повторная проверка после изменений.
+* prompt engineering workflow design
+* AI assistant behavior testing logic
+* tester prompt design
+* multi-step dialogue scenario design
+* LLM-based evaluation criteria
+* structured output planning
+* prompt version comparison logic
+* result summarization workflow
+* Excel-style reporting structure
+* quality control process for prompt improvements
+* portfolio-safe case study preparation
 
-## Демонстрационное видео
+## Key Features
 
-[Смотреть demo-video.mp4](assets/demo-video.mp4)
+* system prompt testing workflow
+* AI tester role configuration
+* simulated customer dialogues
+* multi-step conversation evaluation
+* structured behavior scoring
+* needs and objections extraction
+* pressure and tone analysis
+* summary of weak points
+* prompt version comparison
+* controlled prompt improvement process
+* repeatable regression-style testing
+* export-ready reporting structure
 
-## Скриншоты
+## Evaluation Focus
 
-### Главный экран / тестировщик
-<a href="assets/tester-main.jpg">
-  <img src="assets/tester-main.jpg" width="100%">
-</a>
+The system is designed to evaluate not only whether the assistant answered the user, but how well it behaved during the conversation.
 
-### Генератор тестировщика
-<a href="assets/tester-generator.jpg">
-  <img src="assets/tester-generator.jpg" width="100%">
-</a>
+Typical evaluation dimensions:
 
-### Альтернативный сценарий генератора
-<a href="assets/tester-generator-alt.jpg">
-  <img src="assets/tester-generator-alt.jpg" width="100%">
-</a>
+* clarity of answers
+* relevance to user needs
+* ability to ask useful follow-up questions
+* handling of objections
+* consistency with the system prompt
+* tone and professionalism
+* level of pressure on the user
+* ability to avoid hallucinations
+* ability to stay within business rules
+* overall conversation quality
 
-### Профиль / генератор
-<a href="assets/tester-generator-profile.jpg">
-  <img src="assets/tester-generator-profile.jpg" width="100%">
-</a>
+## Example Use Cases
 
-### Настройки
-<a href="assets/settings-main.jpg">
-  <img src="assets/settings-main.jpg" width="100%">
-</a>
+Neuro Prompt Studio can be used for:
 
-### Настройки промптов
-<a href="assets/settings-prompts.jpg">
-  <img src="assets/settings-prompts.jpg" width="100%">
-</a>
+* testing AI sales assistants
+* checking customer support bots
+* comparing prompt versions
+* improving AI consultant behavior
+* preparing better system prompts
+* detecting prompt regressions
+* validating assistant tone and role compliance
+* analyzing whether the assistant follows the expected script
+* preparing structured reports for prompt improvements
 
-### Статистика тестирования
-<a href="assets/testing-statistics.jpg">
-  <img src="assets/testing-statistics.jpg" width="100%">
-</a>
+## Tech Stack and Concepts
 
-## Почему здесь нет исходного кода
+Main technologies and concepts used in the project:
 
-Этот репозиторий оформлен как case study / showcase.
+* Python
+* OpenAI API
+* LLM evaluation
+* prompt engineering
+* structured prompts
+* multi-agent dialogue simulation
+* system prompt testing
+* conversation analysis
+* structured output
+* Pandas
+* Excel reporting
+* scoring logic
+* test scenario generation
+* controlled prompt iteration
 
-Исходный код не выложен публично, так как проект содержит собственные продуктовые наработки, логику тестирования и архитектурные решения.
+## Architecture Overview
 
-## Что можно показать по запросу
+The system is designed around several core layers.
 
-При необходимости могу отдельно показать:
+### 1. Prompt Configuration Layer
 
-- архитектурную схему;
-- скриншоты интерфейса;
-- описание eval workflow;
-- пример тестового сценария;
-- пример структуры controlled patching;
-- описание мультиагентной логики;
-- ранний исследовательский прототип.
+This layer stores the assistant prompt, tester prompt, business scenario and evaluation settings.
 
-## Что не публикуется
+### 2. Dialogue Generation Layer
 
-В открытый доступ не выкладываются:
+This layer generates test conversations between an AI assistant and a simulated user or tester.
 
-- исходный код;
-- полные системные промпты;
-- внутренняя логика патчинга;
-- рабочие конфигурации;
-- приватные данные;
-- ключи и интеграции.
+### 3. Evaluation Layer
 
-## Ключевые направления
+This layer analyzes the dialogue using structured criteria and produces scores, comments and issue summaries.
 
-- prompt engineering;
-- AI agents;
-- multi-agent scenarios;
-- LLM evaluation;
-- controlled prompt improvement;
-- regression testing for AI behavior;
-- production prompt workflow.
+### 4. Extraction Layer
+
+This layer extracts important conversation elements such as user needs, objections, pressure signals and missed opportunities.
+
+### 5. Reporting Layer
+
+This layer prepares results for review in a structured table or spreadsheet-style report.
+
+### 6. Prompt Improvement Layer
+
+This layer helps identify what should be changed in the prompt and supports controlled prompt iteration.
+
+## Main Workflow
+
+1. The user prepares a system prompt for an AI assistant.
+2. The user defines a testing scenario.
+3. The system generates a realistic dialogue.
+4. The dialogue is evaluated according to predefined criteria.
+5. The system identifies strong and weak points.
+6. The results are collected into a structured report.
+7. The prompt is improved based on the findings.
+8. The updated prompt is tested again.
+9. The new results are compared with previous versions.
+
+## What This Project Demonstrates
+
+This project demonstrates practical LLM engineering beyond simple prompt writing.
+
+It shows experience with:
+
+* designing prompt testing workflows
+* creating AI behavior evaluation systems
+* working with multi-step LLM scenarios
+* structuring prompt improvement cycles
+* analyzing AI assistant behavior
+* preparing evaluation criteria
+* using structured outputs for reports
+* building repeatable testing processes for AI systems
+* turning subjective prompt quality into measurable review criteria
+* presenting private AI workflow projects safely as portfolio case studies
+
+## Why This Matters
+
+In real business workflows, AI assistants need to be reliable, consistent and aligned with business rules.
+
+A prompt that works in one demo can fail when:
+
+* the user asks unexpected questions
+* the conversation becomes longer
+* the user raises objections
+* the assistant needs to follow a script
+* business rules must be respected
+* the prompt is changed without regression testing
+
+Neuro Prompt Studio addresses this by treating prompt engineering as a testable and repeatable process.
+
+## Privacy and Security Notes
+
+This repository is intentionally limited to safe public materials.
+
+The following materials are not published:
+
+* production source code
+* private system prompts
+* private tester prompts
+* real client dialogues
+* API keys
+* `.env` files
+* internal evaluation rules
+* business-specific datasets
+* production logs
+* confidential reports
+* sensitive model settings
+
+This approach keeps the case study useful for portfolio review while protecting private implementation details.
+
+## Related Skills
+
+LLM evaluation, prompt engineering, AI assistant testing, multi-agent workflows, structured output, Python, OpenAI API, Pandas, Excel reporting, dialogue analysis, AI behavior testing, prompt version comparison, regression-style testing for AI systems.
+
+## Additional Information
+
+Additional workflow explanations, architecture notes or examples of evaluation criteria can be provided separately when relevant.
