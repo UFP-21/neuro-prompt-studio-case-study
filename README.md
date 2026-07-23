@@ -107,6 +107,19 @@ Prompt improvements are checked to confirm that critical safety and behavior rul
 
 Different models can be assigned to generation, testing, analysis, improvement, and validation based on cost and quality requirements.
 
+
+### Evaluation statistics
+
+![Evaluation statistics](assets/screenshots/13_statistics_scores.png)
+
+Aggregated evaluation results show completed analyses, average scores, score distribution, and the observed quality range across prompt-testing runs.
+
+### Token usage and testing activity
+
+![Token usage and testing activity](assets/screenshots/14_statistics_token_usage.png)
+
+The statistics module tracks prompt and completion token usage, testing activity, analysis volume, and manual versus automated test runs.
+
 ## Tech stack
 
 - **Frontend:** React, TypeScript, Vite
